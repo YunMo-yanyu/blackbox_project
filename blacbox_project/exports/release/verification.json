@@ -23,7 +23,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797048922120,
+    "checkedAt": 1797049426342,
     "groups": [
       {
         "name": "Clearance Error",
@@ -65,26 +65,46 @@
     "pin1_marks_unchanged": true,
     "unchanged_board_outline_and_keepouts": true,
     "changed_board_record_types": [
-      "COMPONENT (R7 silk layer mapping only)",
-      "POLY (R7 local and J3 embedded outline)",
-      "STRING (C12)"
+      "PAD_NET (J2.1 / J2.2)",
+      "STRING (J2 legends)",
+      "LINE (CAN_P, CAN_N)",
+      "VIA (CAN_N)",
+      "POURED"
     ],
-    "tracks_and_vias_unchanged": true,
-    "all_component_poses_unchanged": true
+    "tracks_and_vias_unchanged": false,
+    "all_component_poses_unchanged": true,
+    "non_CAN_tracks_and_vias_unchanged": true
   },
   "netlist": {
-    "baseline": "blacbox-sample-pcb-netlist.json",
+    "baseline": "4004069:blacbox_project/exports/release/blackbox-pcb-netlist.json",
     "baseline_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
-    "release_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
+    "release_sha256": "7c8f6972ee89660f4a02ffc37be2c46db0e7edc156b222998897fe5f26cf9cf0",
     "nets": 40,
     "connected_pins": 183,
     "added_nets": [],
     "removed_nets": [],
-    "changed_pin_assignments": [],
+    "changed_pin_assignments": [
+      {
+        "pin": "J2.1",
+        "from": "CAN_P",
+        "to": "CAN_N",
+        "position": "left",
+        "signal": "CAN_L",
+        "verified_connection": "U5.6"
+      },
+      {
+        "pin": "J2.2",
+        "from": "CAN_N",
+        "to": "CAN_P",
+        "position": "right",
+        "signal": "CAN_H",
+        "verified_connection": "U5.7"
+      }
+    ],
     "parts_changed": [],
     "schematic_matches_pcb": true,
-    "previous_release_sha256": "a58468e3b63e19f16be4798f3847c0ab3cb4fcfed7421ea1f8a415b8094395a8",
-    "unchanged_except_projectId": true
+    "previous_release_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
+    "unchanged_except_projectId": false
   },
   "fabrication": {
     "assembly_count": 56,
@@ -95,32 +115,19 @@
     "floating_copper_regions": 0,
     "tented_vias_below_J4": 28,
     "outer_copper_gap_mm_approx": [
-      0.2564,
-      0.2556
+      0.25641,
+      0.25559
     ],
     "antenna_clear": true,
     "silkscreen_mask_overlap_mm2": 0,
     "CAM": "Native lceda-pro Gerber ZIP, byte-for-byte unchanged after export. No CAM clipping.",
-    "native_gerber_sha256": "3b2714833bd8f7287d25e2ca3b35fc95fbc862e9b443a5a45bc2975f33eb172d",
+    "native_gerber_sha256": "f75c539ba75df10a2cf43196f41610b8bcf40590a9d1a5871361d038c59db7b2",
     "local_silkscreen_clearance_mm": {
       "R7 / U5.8": 0.10149,
       "J3": 0.11468,
       "C12 / D8": 0.12924
     },
-    "top_and_bottom_silkscreen_mask_intersections": 0,
-    "unchanged_manufacturing_geometry": [
-      "GTL",
-      "GBL",
-      "G1",
-      "G2",
-      "GTS",
-      "GBS",
-      "GTP",
-      "GBP",
-      "GBO",
-      "GKO",
-      "Drills"
-    ]
+    "top_and_bottom_silkscreen_mask_intersections": 0
   },
   "routing": {
     "USB_P_N_total_copper_length_mm": [
@@ -135,7 +142,11 @@
       0.5588
     ],
     "USB_VBUS_local_escape_mm": 0.3556,
-    "notes": "Local pin fanout spacing varies with fixed pads. USB impedance and signal integrity have not been measured."
+    "notes": "Local pin fanout spacing varies with fixed pads. USB impedance and signal integrity have not been measured.",
+    "CAN_P_N_length_mm": [
+      14.659718,
+      14.659719
+    ]
   },
   "format_validate_existing_source_schema_diagnostics": [
     59,
@@ -145,7 +156,7 @@
     6
   ],
   "new_title_change_schema_diagnostics": 0,
-  "pcb_source_sha256": "89b152578149c7b54ff93a19e8183ca0f6f4382171888b1b130978586a2e9811",
+  "pcb_source_sha256": "06e1546a6a520f52b7f3fe67ecc7a866b03dd8efe959c105bdd6d5696dbce88b",
   "pcb_format_validation": {
     "existing_schema_errors": 5,
     "existing_reference_warnings": 2,

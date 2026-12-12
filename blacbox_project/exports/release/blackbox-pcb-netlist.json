@@ -1213,14 +1213,14 @@
         "1": {
           "name": "",
           "number": "1",
-          "net": "CAN_P",
+          "net": "CAN_N",
           "pinClass": "",
           "pinDifferentialPairClass": ""
         },
         "2": {
           "name": "",
           "number": "2",
-          "net": "CAN_N",
+          "net": "CAN_P",
           "pinClass": "",
           "pinDifferentialPairClass": ""
         },
