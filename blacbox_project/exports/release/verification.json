@@ -23,7 +23,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797051302551,
+    "checkedAt": 1797052345305,
     "groups": [
       {
         "name": "Clearance Error",
@@ -60,36 +60,8 @@
     ]
   },
   "unrouted": 0,
-  "locked": {
-    "moved_passives": [
-      "C13",
-      "C2",
-      "C3",
-      "C4",
-      "C6",
-      "R13",
-      "R14",
-      "R15",
-      "R16",
-      "R17",
-      "R18",
-      "R24"
-    ],
-    "unchanged_poses": 45,
-    "unchanged_board_outline_and_keepouts": true,
-    "pin1_marks_unchanged": true,
-    "unchanged_interfaces": true,
-    "changed_record_counts": {
-      "COMPONENT": 12,
-      "VIA": 82,
-      "LINE": 407,
-      "ATTR": 28,
-      "STRING": 13,
-      "POURED": 4
-    }
-  },
   "netlist": {
-    "baseline": "0f5515d",
+    "baseline": "c947253",
     "baseline_sha256": "7c8f6972ee89660f4a02ffc37be2c46db0e7edc156b222998897fe5f26cf9cf0",
     "release_sha256": "7c8f6972ee89660f4a02ffc37be2c46db0e7edc156b222998897fe5f26cf9cf0",
     "nets": 40,
@@ -117,9 +89,95 @@
     "silkscreen_mask_overlap_mm2": 0,
     "CAM": "Native lceda-pro Gerber ZIP, byte-for-byte unchanged after export. No CAM clipping.",
     "native_gerber_sha256": "b505fd5c956a4f17824701060c9c9542a28a933d48bd07f644d92e1675f6ef75",
-    "top_and_bottom_silkscreen_mask_intersections": 0
+    "top_and_bottom_silkscreen_mask_intersections": 0,
+    "comparison_to_v1_1": {
+      "gerber_graphics_identical": [
+        ".G1",
+        ".G2",
+        ".GBL",
+        ".GBO",
+        ".GBP",
+        ".GBS",
+        ".GDD",
+        ".GDL",
+        ".GKO",
+        ".GTA",
+        ".GTL",
+        ".GTO",
+        ".GTP",
+        ".GTS"
+      ],
+      "identical_drill_programs": 3,
+      "identical_flying_probe_data": true,
+      "retained_original_release_files": true
+    }
+  },
+  "pcb_source_sha256": "5f35bb893ea4703cea1c5acb9671aa9992aeac4a7e0e90d7b66366cb8c0de9e4",
+  "pcb_format_validation": {
+    "ok": true,
+    "error": 0,
+    "warning": 0,
+    "info": 1,
+    "byCode": {
+      "REF_UNVERIFIABLE": 1
+    },
+    "info_detail": "META.board references a separate project document. Single-file validation cannot resolve it."
+  },
+  "version": "1.1.1",
+  "v1_1_comparison": {
+    "locked": {
+      "moved_passives": [
+        "C13",
+        "C2",
+        "C3",
+        "C4",
+        "C6",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R24"
+      ],
+      "unchanged_poses": 45,
+      "unchanged_board_outline_and_keepouts": true,
+      "pin1_marks_unchanged": true,
+      "unchanged_interfaces": true,
+      "changed_record_counts": {
+        "COMPONENT": 12,
+        "VIA": 82,
+        "LINE": 407,
+        "ATTR": 28,
+        "STRING": 13,
+        "POURED": 4
+      }
+    },
+    "format_validate_existing_source_schema_diagnostics": [
+      59,
+      39,
+      193,
+      28,
+      6
+    ],
+    "new_title_change_schema_diagnostics": 0
+  },
+  "locked": {
+    "baseline": "c947253",
+    "unchanged_poses": 57,
+    "unchanged_tracks": 466,
+    "unchanged_vias": 120,
+    "unchanged_pours": 4,
+    "unchanged_board_outline_and_keepouts": true,
+    "pin1_marks_unchanged": true,
+    "changed_record_counts": {
+      "PRIMITIVE": 4,
+      "POURED": 2,
+      "PREFERENCE": 1
+    }
   },
   "routing": {
+    "comparison": "0f5515d to V1.1 (unchanged in V1.1.1)",
     "before": {
       "vias": 134,
       "vias_by_net": {
@@ -290,20 +348,5 @@
     "notes": "Sum of trace centerlines by net including branches, excluding via barrels and two obsolete sub-0.05 mil fragments ignored by the editor. Not propagation delay or impedance.",
     "SD_CLK_track_width_mm": 0.1778,
     "SD_CLK_min_to_other_net_trace_mm": 0.64838
-  },
-  "format_validate_existing_source_schema_diagnostics": [
-    59,
-    39,
-    193,
-    28,
-    6
-  ],
-  "new_title_change_schema_diagnostics": 0,
-  "pcb_source_sha256": "92db3382fccd1338d209a16189fb3a6f26d1466f5ef2abb3e386d3dbde789522",
-  "pcb_format_validation": {
-    "existing_schema_errors": 5,
-    "existing_reference_warnings": 2,
-    "new_errors_or_warnings": 0
-  },
-  "version": "1.1"
+  }
 }

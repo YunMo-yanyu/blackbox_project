@@ -1,4 +1,4 @@
-# Blackbox V1.1 · 串口与 CAN 2.0 数据记录及无线广播板
+# Blackbox V1.1.1 · 串口与 CAN 2.0 数据记录及无线广播板
 
 Blackbox 是一块基于 ESP32-S3 的 50 × 50 mm 四层板，面向外部开发板串口调试和经典 CAN 总线记录。板上集成 CAN 收发器、UART 电平缓冲、MicroSD 卡座和 USB Type-C 接口，可用于开发同步采集、离线记录和无线广播应用。
 
@@ -18,9 +18,15 @@ Blackbox 是一块基于 ESP32-S3 的 50 × 50 mm 四层板，面向外部开发
 | **顶层 · 2D** | **底层 · 2D** |
 | [![顶层铜箔、丝印与钻孔](blacbox_project/exports/release/blackbox-top-2D.png)](blacbox_project/exports/release/blackbox-top-2D.png) | [![底层铜箔、丝印与钻孔](blacbox_project/exports/release/blackbox-bottom-2D.png)](blacbox_project/exports/release/blackbox-bottom-2D.png) |
 
+## V1.1.1 工程维护记录
+
+本版沿用 [V1.1](https://github.com/YunMo-yanyu/blackbox_project/commit/c9472536db22d73c39af4b3fefa0387d910462af) 的打样文件。PCB 源文件只补齐了 1 个偏好字段和 4 个显示字段，并清除了 2 条已失去父覆铜边界的旧缓存。57 个器件的位置和方向、466 段走线、120 个过孔、4 个有效覆铜区域及网表均未改变。
+
+通过 `lceda-pro` 重新打开正式工程后，PCB 源格式错误、引用警告、DRC 违规、ERC 违规和未布线数均为 0。重新导出的 14 份 Gerber 图形、3 份钻孔程序及飞针测试数据均与 V1.1 一致。已按 V1.1 下单的板卡无需因本次修复重新打样。
+
 ## V1.1 布局与布线对比
 
-本版基于 [0f5515d](https://github.com/YunMo-yanyu/blackbox_project/tree/0f5515dc92a4854d00af5e34061be7c0c649f086/blacbox_project/exports/release) 调整了 C2、C3、C4、C6、C13、R13～R18 和 R24。其余 45 个器件的位置、方向和所在层均未改变。所有接口、安装孔、板框、天线禁布区和四层叠层保持原样。**贴片请使用 V1.1 坐标文件**，旧版坐标不再适用。
+V1.1 基于 [0f5515d](https://github.com/YunMo-yanyu/blackbox_project/tree/0f5515dc92a4854d00af5e34061be7c0c649f086/blacbox_project/exports/release) 调整了 C2、C3、C4、C6、C13、R13～R18 和 R24。其余 45 个器件的位置、方向和所在层均未改变。所有接口、安装孔、板框、天线禁布区和四层叠层保持原样。**贴片请使用 V1.1 坐标文件**，旧版坐标不再适用。
 
 | 检查项 | 改版前 | V1.1 |
 | --- | ---: | ---: |
@@ -170,9 +176,9 @@ cd blackbox_project/blacbox_project/exports/release
 sha256sum -c SHA256SUMS
 ```
 
-V1.1 经嘉立创 EDA 专业版 CLI 关闭并重开副本复验，ERC、DRC 和未布线数均为 0。原工程重新导出的 PCB 网表与上一版逐字节一致，原理图与 PCB 的 40 个网络、183 个已连接引脚及 57 个器件选型均一致。原生 Gerber 未作二次裁切，正反面丝印与阻焊开窗交叠面积为 0，四层未检出孤立铜区。
+V1.1.1 重新导出的 PCB 网表与 V1.1 逐字节一致，原理图与 PCB 的 40 个网络、183 个已连接引脚和 57 个器件选型一致。原生 Gerber 未作二次裁切，正反面丝印与阻焊开窗交叠面积为 0，四层未检出孤立铜区。
 
-CLI 的 PCB 源格式检查仍报告原版已有的 5 个缺失字段错误和 2 个引用警告，涉及编辑器偏好、显示属性和覆铜引用。本次未新增格式诊断。尚无实板通信、无线性能、连续写卡或阻抗实测结果。
+单独校验 `PCB1.epcb2` 时，CLI 保留 1 条信息级提示 `REF_UNVERIFIABLE`，表示单文件检查无法解析跨文档的 `META.board` 引用。对应文档在工程内。尚无实板通信、无线性能、连续写卡或阻抗实测结果。
 
 ### 参考资料
 
