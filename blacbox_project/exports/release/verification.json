@@ -23,7 +23,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797048332498,
+    "checkedAt": 1797048922120,
     "groups": [
       {
         "name": "Clearance Error",
@@ -62,27 +62,29 @@
   "unrouted": 0,
   "locked": {
     "components_unchanged": 57,
-    "silkscreen_unchanged_in_editor": true,
     "pin1_marks_unchanged": true,
     "unchanged_board_outline_and_keepouts": true,
     "changed_board_record_types": [
-      "LINE",
-      "VIA",
-      "POUR",
-      "POURED"
-    ]
+      "COMPONENT (R7 silk layer mapping only)",
+      "POLY (R7 local and J3 embedded outline)",
+      "STRING (C12)"
+    ],
+    "tracks_and_vias_unchanged": true,
+    "all_component_poses_unchanged": true
   },
   "netlist": {
     "baseline": "blacbox-sample-pcb-netlist.json",
     "baseline_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
-    "release_sha256": "a58468e3b63e19f16be4798f3847c0ab3cb4fcfed7421ea1f8a415b8094395a8",
+    "release_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
     "nets": 40,
     "connected_pins": 183,
     "added_nets": [],
     "removed_nets": [],
     "changed_pin_assignments": [],
     "parts_changed": [],
-    "schematic_matches_pcb": true
+    "schematic_matches_pcb": true,
+    "previous_release_sha256": "a58468e3b63e19f16be4798f3847c0ab3cb4fcfed7421ea1f8a415b8094395a8",
+    "unchanged_except_projectId": true
   },
   "fabrication": {
     "assembly_count": 56,
@@ -98,8 +100,27 @@
     ],
     "antenna_clear": true,
     "silkscreen_mask_overlap_mm2": 0,
-    "CAM": "Clipped top legend at three existing mask conflicts only. Native project legend is locked. Use the supplied Gerber for ordering.",
-    "native_gerber_sha256": "4697a6e900f33ad6d5d459346203966423e493b5d3e3f04f38ff767fd830f36c"
+    "CAM": "Native lceda-pro Gerber ZIP, byte-for-byte unchanged after export. No CAM clipping.",
+    "native_gerber_sha256": "3b2714833bd8f7287d25e2ca3b35fc95fbc862e9b443a5a45bc2975f33eb172d",
+    "local_silkscreen_clearance_mm": {
+      "R7 / U5.8": 0.10149,
+      "J3": 0.11468,
+      "C12 / D8": 0.12924
+    },
+    "top_and_bottom_silkscreen_mask_intersections": 0,
+    "unchanged_manufacturing_geometry": [
+      "GTL",
+      "GBL",
+      "G1",
+      "G2",
+      "GTS",
+      "GBS",
+      "GTP",
+      "GBP",
+      "GBO",
+      "GKO",
+      "Drills"
+    ]
   },
   "routing": {
     "USB_P_N_total_copper_length_mm": [
@@ -123,5 +144,11 @@
     28,
     6
   ],
-  "new_title_change_schema_diagnostics": 0
+  "new_title_change_schema_diagnostics": 0,
+  "pcb_source_sha256": "89b152578149c7b54ff93a19e8183ca0f6f4382171888b1b130978586a2e9811",
+  "pcb_format_validation": {
+    "existing_schema_errors": 5,
+    "existing_reference_warnings": 2,
+    "new_errors_or_warnings": 0
+  }
 }
