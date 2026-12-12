@@ -23,7 +23,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797049426342,
+    "checkedAt": 1797051302551,
     "groups": [
       {
         "name": "Clearance Error",
@@ -61,50 +61,45 @@
   },
   "unrouted": 0,
   "locked": {
-    "components_unchanged": 57,
-    "pin1_marks_unchanged": true,
-    "unchanged_board_outline_and_keepouts": true,
-    "changed_board_record_types": [
-      "PAD_NET (J2.1 / J2.2)",
-      "STRING (J2 legends)",
-      "LINE (CAN_P, CAN_N)",
-      "VIA (CAN_N)",
-      "POURED"
+    "moved_passives": [
+      "C13",
+      "C2",
+      "C3",
+      "C4",
+      "C6",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R24"
     ],
-    "tracks_and_vias_unchanged": false,
-    "all_component_poses_unchanged": true,
-    "non_CAN_tracks_and_vias_unchanged": true
+    "unchanged_poses": 45,
+    "unchanged_board_outline_and_keepouts": true,
+    "pin1_marks_unchanged": true,
+    "unchanged_interfaces": true,
+    "changed_record_counts": {
+      "COMPONENT": 12,
+      "VIA": 82,
+      "LINE": 407,
+      "ATTR": 28,
+      "STRING": 13,
+      "POURED": 4
+    }
   },
   "netlist": {
-    "baseline": "4004069:blacbox_project/exports/release/blackbox-pcb-netlist.json",
-    "baseline_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
+    "baseline": "0f5515d",
+    "baseline_sha256": "7c8f6972ee89660f4a02ffc37be2c46db0e7edc156b222998897fe5f26cf9cf0",
     "release_sha256": "7c8f6972ee89660f4a02ffc37be2c46db0e7edc156b222998897fe5f26cf9cf0",
     "nets": 40,
     "connected_pins": 183,
     "added_nets": [],
     "removed_nets": [],
-    "changed_pin_assignments": [
-      {
-        "pin": "J2.1",
-        "from": "CAN_P",
-        "to": "CAN_N",
-        "position": "left",
-        "signal": "CAN_L",
-        "verified_connection": "U5.6"
-      },
-      {
-        "pin": "J2.2",
-        "from": "CAN_N",
-        "to": "CAN_P",
-        "position": "right",
-        "signal": "CAN_H",
-        "verified_connection": "U5.7"
-      }
-    ],
+    "changed_pin_assignments": [],
     "parts_changed": [],
     "schematic_matches_pcb": true,
-    "previous_release_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
-    "unchanged_except_projectId": false
+    "byte_identical": true
   },
   "fabrication": {
     "assembly_count": 56,
@@ -113,40 +108,188 @@
     ],
     "drills": 3,
     "floating_copper_regions": 0,
-    "tented_vias_below_J4": 28,
+    "tented_vias_below_J4": 18,
     "outer_copper_gap_mm_approx": [
       0.25641,
-      0.25559
+      0.2564
     ],
     "antenna_clear": true,
     "silkscreen_mask_overlap_mm2": 0,
     "CAM": "Native lceda-pro Gerber ZIP, byte-for-byte unchanged after export. No CAM clipping.",
-    "native_gerber_sha256": "f75c539ba75df10a2cf43196f41610b8bcf40590a9d1a5871361d038c59db7b2",
-    "local_silkscreen_clearance_mm": {
-      "R7 / U5.8": 0.10149,
-      "J3": 0.11468,
-      "C12 / D8": 0.12924
-    },
+    "native_gerber_sha256": "b505fd5c956a4f17824701060c9c9542a28a933d48bd07f644d92e1675f6ef75",
     "top_and_bottom_silkscreen_mask_intersections": 0
   },
   "routing": {
-    "USB_P_N_total_copper_length_mm": [
-      19.768489,
-      19.768488
-    ],
+    "before": {
+      "vias": 134,
+      "vias_by_net": {
+        "USB_N": 2,
+        "USB_P": 2,
+        "CAN_N": 2,
+        "LED_CAN": 2,
+        "LED_SD": 2,
+        "LED_UART": 2,
+        "BOOT0": 2,
+        "CHIP_EN": 2,
+        "TWAI_RX": 2,
+        "TX_BUF": 2,
+        "USB_FUSED": 2,
+        "VBUS_SNS": 2,
+        "TWAI_TX": 2,
+        "USB_VBUS": 2,
+        "GH_FUSED": 2,
+        "GH_5V_IN": 2,
+        "SYS_5V": 4,
+        "CC1": 2,
+        "GND": 45,
+        "3V3": 30,
+        "CC2": 2,
+        "SD_CLK": 1,
+        "SD_D0": 2,
+        "SD_D1": 2,
+        "SD_D2": 2,
+        "SD_D3": 1,
+        "SD_CMD": 2,
+        "SD_CD": 3,
+        "TWAI_RS": 2,
+        "MCU_RX": 2,
+        "MCU_TX": 2
+      },
+      "track_mm": {
+        "3V3": 32.216737,
+        "BOOT0": 44.605346,
+        "CAN_N": 14.659719,
+        "CAN_P": 14.659718,
+        "CC1": 10.50139,
+        "CC2": 20.367437,
+        "CHIP_EN": 37.489832,
+        "GH_5V_IN": 9.211369,
+        "GH_FUSED": 9.571242,
+        "GH_RX": 2.588406,
+        "GH_TX": 6.740773,
+        "GND": 66.096431,
+        "LED_CAN": 28.875643,
+        "LED_SD": 28.612617,
+        "LED_UART": 28.665222,
+        "L_CAN_A": 3.945717,
+        "L_PWR_A": 3.998322,
+        "L_SD_A": 3.945717,
+        "L_UART_A": 3.945717,
+        "MCU_RX": 28.657682,
+        "MCU_TX": 30.486535,
+        "RX_BUF": 11.432708,
+        "SD_CD": 19.850027,
+        "SD_CLK": 27.026966,
+        "SD_CMD": 28.040173,
+        "SD_D0": 23.319087,
+        "SD_D1": 28.121052,
+        "SD_D2": 35.358651,
+        "SD_D3": 29.205659,
+        "SYS_5V": 70.648127,
+        "TWAI_RS": 29.003231,
+        "TWAI_RX": 27.813297,
+        "TWAI_TX": 27.508619,
+        "TX_BUF": 7.781122,
+        "TX_VIO": 10.190876,
+        "USB_FUSED": 26.625621,
+        "USB_N": 19.768488,
+        "USB_P": 19.768489,
+        "USB_VBUS": 27.890175,
+        "VBUS_SNS": 18.820956
+      },
+      "sum_mm": 918.015,
+      "pad_center_distance_xy_mm": {
+        "C2_1-U1_2": 23.519,
+        "C3_1-U1_2": 25.833,
+        "C6_1-U4_1": 6.188,
+        "C13_1-J4_4": 9.623
+      }
+    },
+    "after": {
+      "vias": 120,
+      "vias_by_net": {
+        "BOOT0": 2,
+        "CHIP_EN": 2,
+        "TWAI_RX": 2,
+        "TX_BUF": 2,
+        "VBUS_SNS": 2,
+        "TWAI_TX": 2,
+        "USB_VBUS": 2,
+        "GH_5V_IN": 2,
+        "CC1": 2,
+        "GND": 44,
+        "CC2": 2,
+        "SD_CLK": 1,
+        "SD_CMD": 1,
+        "TWAI_RS": 2,
+        "MCU_RX": 2,
+        "MCU_TX": 2,
+        "3V3": 26,
+        "SYS_5V": 4,
+        "USB_FUSED": 2,
+        "SD_D0": 2,
+        "SD_D1": 2,
+        "SD_CD": 1,
+        "SD_D2": 2,
+        "SD_D3": 1,
+        "LED_CAN": 2,
+        "LED_UART": 2,
+        "LED_SD": 2,
+        "CAN_N": 2
+      },
+      "track_mm": {
+        "3V3": 36.549009,
+        "BOOT0": 44.605346,
+        "CAN_N": 14.453215,
+        "CAN_P": 14.453217,
+        "CC1": 10.50139,
+        "CC2": 20.367437,
+        "CHIP_EN": 37.489832,
+        "GH_5V_IN": 9.211369,
+        "GH_FUSED": 9.160582,
+        "GH_RX": 2.588406,
+        "GH_TX": 6.740773,
+        "GND": 65.456842,
+        "LED_CAN": 28.919872,
+        "LED_SD": 28.755744,
+        "LED_UART": 28.625283,
+        "L_CAN_A": 3.945717,
+        "L_PWR_A": 3.998322,
+        "L_SD_A": 3.945717,
+        "L_UART_A": 3.945717,
+        "MCU_RX": 28.657682,
+        "MCU_TX": 30.486535,
+        "RX_BUF": 10.423589,
+        "SD_CD": 16.597112,
+        "SD_CLK": 27.026966,
+        "SD_CMD": 22.003044,
+        "SD_D0": 20.898863,
+        "SD_D1": 19.53207,
+        "SD_D2": 25.370469,
+        "SD_D3": 25.405068,
+        "SYS_5V": 65.732023,
+        "TWAI_RS": 29.003231,
+        "TWAI_RX": 27.813297,
+        "TWAI_TX": 27.508619,
+        "TX_BUF": 7.781122,
+        "TX_VIO": 10.190876,
+        "USB_FUSED": 24.749191,
+        "USB_N": 18.27671,
+        "USB_P": 18.276712,
+        "USB_VBUS": 27.890175,
+        "VBUS_SNS": 18.820956
+      },
+      "sum_mm": 876.158,
+      "pad_center_distance_xy_mm": {
+        "C2_1-U1_2": 7.365,
+        "C3_1-U1_2": 4.254,
+        "C6_1-U4_1": 4.419,
+        "C13_1-J4_4": 2.556
+      }
+    },
+    "notes": "Sum of trace centerlines by net including branches, excluding via barrels and two obsolete sub-0.05 mil fragments ignored by the editor. Not propagation delay or impedance.",
     "SD_CLK_track_width_mm": 0.1778,
-    "SD_CLK_min_to_other_net_trace_mm": 0.64838,
-    "J1_USB_VBUS_min_slot_edge_gap_mm": 0.88348,
-    "power_trunks_mm": [
-      0.508,
-      0.5588
-    ],
-    "USB_VBUS_local_escape_mm": 0.3556,
-    "notes": "Local pin fanout spacing varies with fixed pads. USB impedance and signal integrity have not been measured.",
-    "CAN_P_N_length_mm": [
-      14.659718,
-      14.659719
-    ]
+    "SD_CLK_min_to_other_net_trace_mm": 0.64838
   },
   "format_validate_existing_source_schema_diagnostics": [
     59,
@@ -156,10 +299,11 @@
     6
   ],
   "new_title_change_schema_diagnostics": 0,
-  "pcb_source_sha256": "06e1546a6a520f52b7f3fe67ecc7a866b03dd8efe959c105bdd6d5696dbce88b",
+  "pcb_source_sha256": "92db3382fccd1338d209a16189fb3a6f26d1466f5ef2abb3e386d3dbde789522",
   "pcb_format_validation": {
     "existing_schema_errors": 5,
     "existing_reference_warnings": 2,
     "new_errors_or_warnings": 0
-  }
+  },
+  "version": "1.1"
 }

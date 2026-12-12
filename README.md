@@ -1,4 +1,4 @@
-# Blackbox · 串口与 CAN 2.0 数据记录及无线广播板
+# Blackbox V1.1 · 串口与 CAN 2.0 数据记录及无线广播板
 
 Blackbox 是一块基于 ESP32-S3 的 50 × 50 mm 四层板，面向外部开发板串口调试和经典 CAN 总线记录。板上集成 CAN 收发器、UART 电平缓冲、MicroSD 卡座和 USB Type-C 接口，可用于开发同步采集、离线记录和无线广播应用。
 
@@ -17,6 +17,29 @@ Blackbox 是一块基于 ESP32-S3 的 50 × 50 mm 四层板，面向外部开发
 | [![顶层三维渲染，显示主控、USB、CAN 和串口座](blacbox_project/exports/release/blackbox-top-3D.png)](blacbox_project/exports/release/blackbox-top-3D.png) | [![底层三维渲染，显示 MicroSD 卡座](blacbox_project/exports/release/blackbox-bottom-3D.png)](blacbox_project/exports/release/blackbox-bottom-3D.png) |
 | **顶层 · 2D** | **底层 · 2D** |
 | [![顶层铜箔、丝印与钻孔](blacbox_project/exports/release/blackbox-top-2D.png)](blacbox_project/exports/release/blackbox-top-2D.png) | [![底层铜箔、丝印与钻孔](blacbox_project/exports/release/blackbox-bottom-2D.png)](blacbox_project/exports/release/blackbox-bottom-2D.png) |
+
+## V1.1 布局与布线对比
+
+本版基于 [0f5515d](https://github.com/YunMo-yanyu/blackbox_project/tree/0f5515dc92a4854d00af5e34061be7c0c649f086/blacbox_project/exports/release) 调整了 C2、C3、C4、C6、C13、R13～R18 和 R24。其余 45 个器件的位置、方向和所在层均未改变。所有接口、安装孔、板框、天线禁布区和四层叠层保持原样。**贴片请使用 V1.1 坐标文件**，旧版坐标不再适用。
+
+| 检查项 | 改版前 | V1.1 |
+| --- | ---: | ---: |
+| C3（100 nF）至 U1 供电脚 | 25.83 mm | 4.25 mm |
+| C2（10 µF）至 U1 供电脚 | 23.52 mm | 7.37 mm |
+| C6 至 U4 输入脚 | 6.19 mm | 4.42 mm |
+| C13 至 J4 供电脚 | 9.62 mm | 2.56 mm |
+| SYS_5V 累计走线 | 70.65 mm | 65.73 mm |
+| USB_P / USB_N 累计走线 | 19.768 / 19.768 mm | 18.277 / 18.277 mm |
+| CAN_P / CAN_N 累计走线 | 14.660 / 14.660 mm | 14.453 / 14.453 mm |
+| SD_D0～D3 与 SD_CMD 合计 | 144.04 mm | 113.21 mm |
+| 全板信号与电源走线合计（含地线） | 918.02 mm | 876.16 mm |
+| USB 数据过孔 / 全板过孔 | 4 / 134 | 0 / 120 |
+
+前四项按供电焊盘中心在板面上的投影距离计算。其余长度按走线中心线统计，包含分支，排除过孔孔壁和铺铜。详细数据见[校验报告](blacbox_project/exports/release/verification.json)。累计线长不能直接推算端到端时延或差分阻抗。
+
+- **电源与 USB**　C2、C3 靠近模组 3V3 入口。D8 至 C5 改走顶层。J1 的正反插数据脚在顶层汇合，经 D1 到 U1 全程不换层。
+- **CAN 与 LED**　保留 CAN_L 的两颗换层过孔，避开 J2 焊盘。三路活动灯信号在模组右侧跨过焊盘排，过孔按列对齐。
+- **MicroSD**　缩短上拉支线，SD_CMD 和 SD_CD 各保留一颗过孔。SD_CLK 线宽 0.178 mm，同层异网走线边缘最小间距为 0.648 mm。J4 投影区内 18 个过孔均盖油。
 
 ## 硬件参数
 
@@ -147,7 +170,9 @@ cd blackbox_project/blacbox_project/exports/release
 sha256sum -c SHA256SUMS
 ```
 
-当前发布版记录为 ERC 0、DRC 0、未布线 0；原理图与 PCB 的 40 个网络、183 个已连接引脚一致。校验报告单独记录了源文件格式诊断。以上为设计文件检查，尚无实板通信、无线性能、连续写卡或阻抗实测结果。
+V1.1 经嘉立创 EDA 专业版 CLI 关闭并重开副本复验，ERC、DRC 和未布线数均为 0。原工程重新导出的 PCB 网表与上一版逐字节一致，原理图与 PCB 的 40 个网络、183 个已连接引脚及 57 个器件选型均一致。原生 Gerber 未作二次裁切，正反面丝印与阻焊开窗交叠面积为 0，四层未检出孤立铜区。
+
+CLI 的 PCB 源格式检查仍报告原版已有的 5 个缺失字段错误和 2 个引用警告，涉及编辑器偏好、显示属性和覆铜引用。本次未新增格式诊断。尚无实板通信、无线性能、连续写卡或阻抗实测结果。
 
 ### 参考资料
 
