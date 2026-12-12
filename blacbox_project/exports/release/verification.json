@@ -1,0 +1,127 @@
+{
+  "project_title": "blackbox_project",
+  "board_mm": [
+    50,
+    50
+  ],
+  "copper_stack": [
+    "L1",
+    "In1 GND",
+    "In2 3V3",
+    "L4"
+  ],
+  "pages": [
+    "00_Top_Overview",
+    "01_Power_USB",
+    "02_MCU_ESP32S3",
+    "03_CAN_UART",
+    "04_MicroSD_LED"
+  ],
+  "erc": [],
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797048332498,
+    "groups": [
+      {
+        "name": "Clearance Error",
+        "count": 0
+      },
+      {
+        "name": "Clearance Error in the same footprint",
+        "count": 0
+      },
+      {
+        "name": "Physical Error",
+        "count": 0
+      },
+      {
+        "name": "Differential Pair Error",
+        "count": 0
+      },
+      {
+        "name": "Connection Error",
+        "count": 0
+      },
+      {
+        "name": "Netlist Error",
+        "count": 0
+      },
+      {
+        "name": "Panel Interference",
+        "count": 0
+      },
+      {
+        "name": "Creepage Error",
+        "count": 0
+      }
+    ]
+  },
+  "unrouted": 0,
+  "locked": {
+    "components_unchanged": 57,
+    "silkscreen_unchanged_in_editor": true,
+    "pin1_marks_unchanged": true,
+    "unchanged_board_outline_and_keepouts": true,
+    "changed_board_record_types": [
+      "LINE",
+      "VIA",
+      "POUR",
+      "POURED"
+    ]
+  },
+  "netlist": {
+    "baseline": "blacbox-sample-pcb-netlist.json",
+    "baseline_sha256": "6d73e3ce009f5e7f50772c639ca8ce9fb225031ff88faddeec9884cf43f75e10",
+    "release_sha256": "a58468e3b63e19f16be4798f3847c0ab3cb4fcfed7421ea1f8a415b8094395a8",
+    "nets": 40,
+    "connected_pins": 183,
+    "added_nets": [],
+    "removed_nets": [],
+    "changed_pin_assignments": [],
+    "parts_changed": [],
+    "schematic_matches_pcb": true
+  },
+  "fabrication": {
+    "assembly_count": 56,
+    "DNP": [
+      "R7"
+    ],
+    "drills": 3,
+    "floating_copper_regions": 0,
+    "tented_vias_below_J4": 28,
+    "outer_copper_gap_mm_approx": [
+      0.2564,
+      0.2556
+    ],
+    "antenna_clear": true,
+    "silkscreen_mask_overlap_mm2": 0,
+    "CAM": "Clipped top legend at three existing mask conflicts only. Native project legend is locked. Use the supplied Gerber for ordering.",
+    "native_gerber_sha256": "4697a6e900f33ad6d5d459346203966423e493b5d3e3f04f38ff767fd830f36c"
+  },
+  "routing": {
+    "USB_P_N_total_copper_length_mm": [
+      19.768489,
+      19.768488
+    ],
+    "SD_CLK_track_width_mm": 0.1778,
+    "SD_CLK_min_to_other_net_trace_mm": 0.64838,
+    "J1_USB_VBUS_min_slot_edge_gap_mm": 0.88348,
+    "power_trunks_mm": [
+      0.508,
+      0.5588
+    ],
+    "USB_VBUS_local_escape_mm": 0.3556,
+    "notes": "Local pin fanout spacing varies with fixed pads. USB impedance and signal integrity have not been measured."
+  },
+  "format_validate_existing_source_schema_diagnostics": [
+    59,
+    39,
+    193,
+    28,
+    6
+  ],
+  "new_title_change_schema_diagnostics": 0
+}

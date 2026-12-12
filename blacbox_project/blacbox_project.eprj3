@@ -1,0 +1,132 @@
+{
+  "name": "blacbox_project",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-11 19:22:55",
+  "updated_at": "2026-12-11 19:22:55",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "9777f818987cbde9",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "01dd8a62cb1bba86": {
+        "uuid": "01dd8a62cb1bba86",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "95b15b1703944f6a": {
+        "uuid": "95b15b1703944f6a",
+        "name": "Schematic1",
+        "board": "01dd8a62cb1bba86",
+        "source": "",
+        "version": "1797047124040",
+        "updateTime": 1797047124040
+      }
+    },
+    "sheets": {
+      "07cc738da31a8a8a": {
+        "uuid": "07cc738da31a8a8a",
+        "title": "00_Top_Overview",
+        "schematic_uuid": "95b15b1703944f6a",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797047122504",
+        "updateTime": 1797047122504
+      },
+      "b7e0aec8a3fd4714": {
+        "uuid": "b7e0aec8a3fd4714",
+        "title": "01_Power_USB",
+        "schematic_uuid": "95b15b1703944f6a",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797047122917",
+        "updateTime": 1797047122917
+      },
+      "87d264dede408753": {
+        "uuid": "87d264dede408753",
+        "title": "02_MCU_ESP32S3",
+        "schematic_uuid": "95b15b1703944f6a",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797047123318",
+        "updateTime": 1797047123318
+      },
+      "265e84949d6e6d2b": {
+        "uuid": "265e84949d6e6d2b",
+        "title": "03_CAN_UART",
+        "schematic_uuid": "95b15b1703944f6a",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797047123687",
+        "updateTime": 1797047123687
+      },
+      "30967afa7ac9376d": {
+        "uuid": "30967afa7ac9376d",
+        "title": "04_MicroSD_LED",
+        "schematic_uuid": "95b15b1703944f6a",
+        "zIndex": 16,
+        "source": "",
+        "version": "1797047124040",
+        "updateTime": 1797047124040
+      }
+    },
+    "pcbs": {
+      "c52020582f8d0363": {
+        "uuid": "c52020582f8d0363",
+        "title": "PCB1",
+        "board": "01dd8a62cb1bba86",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797048309103",
+        "updateTime": 1797048309103
+      }
+    },
+    "panels": {
+      "fad52d86b653798c": {
+        "uuid": "fad52d86b653798c",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "9777f818987cbde9",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "baseline": "Netlist_PCB1_2026-12-12.tel",
+  "checks": {
+    "blacbox-final-schematic-netlist.json": {
+      "before_networks": 40,
+      "after_networks": 40,
+      "before_connected_pin_count": 183,
+      "after_connected_pin_count": 183,
+      "networks_added": [],
+      "networks_removed": [],
+      "pins_added": [],
+      "pins_removed": [],
+      "pin_connections_changed": {},
+      "devices_added": [],
+      "devices_removed": [],
+      "specified_part_change": {
+        "R22": [
+          "C23138",
+          "C21190"
+        ]
+      },
+      "devices": 57
+    },
+    "blacbox-final-pcb-netlist.json": {
+      "before_networks": 40,
+      "after_networks": 40,
+      "before_connected_pin_count": 183,
+      "after_connected_pin_count": 183,
+      "networks_added": [],
+      "networks_removed": [],
+      "pins_added": [],
+      "pins_removed": [],
+      "pin_connections_changed": {},
+      "devices_added": [],
+      "devices_removed": [],
+      "specified_part_change": {
+        "R22": [
+          "C23138",
+          "C21190"
+        ]
+      },
+      "devices": 57
+    }
+  }
+}
